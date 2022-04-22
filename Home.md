@@ -13,3 +13,7 @@ head_swap:left real vs right fake
 
 ![image](https://user-images.githubusercontent.com/20719321/164582765-f9cddb49-bf8e-493b-9fdc-053d3e7e9efa.png)
 
+diff pose with the same texture:
+![image](https://user-images.githubusercontent.com/20719321/164583084-dd4e9847-2f0e-43b5-b5ff-49e86a95304b.png)
+
+
