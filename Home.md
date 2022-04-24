@@ -21,4 +21,12 @@ same pose with diff texture:
 
 ![image](https://user-images.githubusercontent.com/20719321/164583209-ab14afa5-d1d4-4cbb-b944-4ca9f5837da3.png)
 
+6w train:
+
+![image](https://user-images.githubusercontent.com/20719321/164969083-fbefca48-e7c8-4c0b-8531-3211c56246f9.png)
+
+![image](https://user-images.githubusercontent.com/20719321/164968862-b1c8e63a-0593-45f2-8b7a-830a5c94775e.png)
+
+![image](https://user-images.githubusercontent.com/20719321/164968871-783a3750-f38c-4406-9a7c-21c2b1fec367.png)
+
 
